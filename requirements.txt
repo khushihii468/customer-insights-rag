@@ -1,0 +1,8 @@
+pandas>=2.0,<3
+chromadb>=0.5,<2
+sentence-transformers>=3,<6
+spacy>=3.7,<4
+nltk>=3.9,<4
+textblob>=0.18,<1
+requests>=2.31,<3
+python-dotenv>=1,<2

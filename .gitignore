@@ -1,0 +1,41 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+
+# Customer datasets
+*.csv
+*.xlsx
+*.xls
+
+# Generated databases and embeddings
+*.db
+*.sqlite
+*.sqlite3
+chroma_db/
+
+# Logs and generated outputs
+*.log
+outputs/
+
+# macOS
+.DS_Store
+
+# IDE settings
+.vscode/
+.idea/
+
+# Archives
+*.zip
+
+!data/sample_visits.csv
